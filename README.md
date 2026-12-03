@@ -24,4 +24,4 @@
 ## Download & Releases
 
 Ready to customize your Windows experience? Head over to the [Releases](../../releases) page to download the latest version of Windhawk-Windows-Mod-Loader and explore available mods.
-                                   
+                                    
